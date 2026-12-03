@@ -1,0 +1,28 @@
+{
+  "model_name": "Stacking Regressor",
+  "test_metrics": {
+    "model": "Stacking Regressor",
+    "cv_rmse": 3.921221537338931,
+    "mae": 3.0846735086698702,
+    "mse": 14.94925096346237,
+    "rmse": 3.8664261228507097,
+    "r2": 0.828647657306653
+  },
+  "train_rows": 33210,
+  "test_rows": 8303,
+  "cleaning": {
+    "duplicates_removed": 0,
+    "invalid_target_or_coordinates_removed": 4071
+  },
+  "random_state": 42,
+  "artifact_paths": [
+    "backend/models/best_model.joblib",
+    "models/model_pipeline.joblib"
+  ],
+  "tuning_best_params": {
+    "n_estimators": 120,
+    "min_samples_leaf": 4,
+    "max_features": 0.7,
+    "max_depth": 14
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "method": "RandomizedSearchCV",
+  "cv_folds": 3,
+  "n_iter": 6,
+  "random_state": 42,
+  "search_space": {
+    "n_estimators": [
+      80,
+      120,
+      150
+    ],
+    "max_depth": [
+      14,
+      18,
+      22,
+      "None"
+    ],
+    "min_samples_leaf": [
+      2,
+      4,
+      6
+    ],
+    "max_features": [
+      0.7,
+      1.0,
+      "sqrt"
+    ]
+  },
+  "best_params": {
+    "n_estimators": 120,
+    "min_samples_leaf": 4,
+    "max_features": 0.7,
+    "max_depth": 14
+  },
+  "best_cv_rmse": 3.9264019353725477,
+  "untuned_rf": {
+    "model": "Random Forest",
+    "cv_rmse": 4.03645213573526,
+    "mae": 3.13901335366896,
+    "mse": 15.64399101387166,
+    "rmse": 3.95524854008843,
+    "r2": 0.8206843596476943
+  },
+  "tuned_rf": {
+    "model": "Tuned Random Forest",
+    "cv_rmse": 3.9264019353725477,
+    "mae": 3.082045811758289,
+    "mse": 14.957358616515796,
+    "rmse": 3.8674744493681916,
+    "r2": 0.8285547252027071
+  },
+  "cv_rmse_improvement": 0.1100502003627124,
+  "test_rmse_improvement": 0.08777409072023845
+}

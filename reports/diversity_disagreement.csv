@@ -1,0 +1,6 @@
+,Linear Regression,Decision Tree,Tuned Random Forest,Gradient Boosting,AdaBoost
+Linear Regression,0.0,4.3497,3.7941,2.7448,2.914
+Decision Tree,4.3497,0.0,1.9822,2.9968,4.4208
+Tuned Random Forest,3.7941,1.9822,0.0,1.9896,3.9415
+Gradient Boosting,2.7448,2.9968,1.9896,0.0,2.7898
+AdaBoost,2.914,4.4208,3.9415,2.7898,0.0

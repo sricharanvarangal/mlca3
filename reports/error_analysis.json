@@ -1,0 +1,28 @@
+{
+  "mean_residual": 0.07098916792269697,
+  "std_residual": 3.866007187675308,
+  "mae": 3.0846735086698702,
+  "p90_abs_error": 6.145930052970657,
+  "p95_abs_error": 7.32811673738808,
+  "max_abs_error": 20.397653923097394,
+  "high_error_count_gt_8min": 281,
+  "mae_by_traffic": {
+    "High": 3.363,
+    "Jam": 3.445,
+    "Low": 2.589,
+    "Medium": 3.056
+  },
+  "mae_by_city": {
+    "Metropolitian": 3.085,
+    "Semi-Urban": 4.513,
+    "Urban": 3.04
+  },
+  "mae_by_weather": {
+    "Cloudy": 2.731,
+    "Fog": 2.724,
+    "Sandstorms": 3.334,
+    "Stormy": 3.255,
+    "Sunny": 3.008,
+    "Windy": 3.275
+  }
+}
